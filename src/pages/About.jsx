@@ -14,9 +14,9 @@ export default function About() {
           <div className="space-y-4 text-ink/75">
             <p className="kicker">About us</p>
             <h2 className="text-3xl text-ink sm:text-4xl">Who we are</h2>
-            <p>{company.name} looks after homes and businesses in Abu Dhabi, from a dripping tap to a full repaint.</p>
+            <p>{company.name} looks after Homes and Businesses in Abu Dhabi, from a dripping tap to a full repaint.</p>
             <p>
-              We handle AC, electrical, plumbing, painting, carpentry, civil, cleaning and handyman work, so you have one company
+              We handle AC, Electrical, Plumbing, Painting, Carpentry, Civil, Renovation, Pool Maintenance, Cleaning and Handyman work, so you have one company
               to call. Our aim is simple: understand the problem, explain the work clearly and finish it properly.
             </p>
           </div>

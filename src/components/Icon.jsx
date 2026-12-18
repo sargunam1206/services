@@ -1,6 +1,6 @@
-import { BrickWall, Droplets, Hammer, PaintRoller, Snowflake, Sparkles, Wrench, Zap } from 'lucide-react'
+import { BrickWall, Droplets, Hammer, HardHat, PaintRoller, Snowflake, Sparkles, Waves, Wrench, Zap } from 'lucide-react'
 
-const icons = { BrickWall, Droplets, Hammer, PaintRoller, Snowflake, Sparkles, Wrench, Zap }
+const icons = { BrickWall, Droplets, Hammer, HardHat, PaintRoller, Snowflake, Sparkles, Waves, Wrench, Zap }
 
 export default function Icon({ name, ...props }) {
   const Glyph = icons[name] ?? Wrench

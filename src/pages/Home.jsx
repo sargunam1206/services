@@ -9,8 +9,8 @@ import Icon from '../components/Icon.jsx'
 import Section from '../components/Section.jsx'
 import WhatsAppIcon from '../components/WhatsAppIcon.jsx'
 
-// Grid position of each service photo tile: one large, one wide, the rest square.
-const tileSize = ['sm:col-span-2 lg:row-span-2', '', '', '', '', '', '', 'sm:col-span-2']
+// Size of each service photo tile: one large, three wide, the rest square (fills a 4-column grid exactly).
+const tileSize = ['sm:col-span-2 lg:row-span-2', '', '', '', '', 'sm:col-span-2', '', '', 'sm:col-span-2', 'sm:col-span-2']
 
 export default function Home() {
   return (
@@ -25,10 +25,10 @@ export default function Home() {
               <span className="size-2 rounded-full bg-orange" />Serving Abu Dhabi
             </p>
             <h1 className="mt-6 max-w-2xl text-4xl leading-[1.1] sm:text-6xl">
-              Fixed properly. <span className="text-orange">One team</span> for your whole property.
+              Fixed Properly. <span className="text-orange">One Team</span> for your Whole Property.
             </h1>
             <p className="mt-5 max-w-lg text-lg text-white/80">
-              Mabrey General Maintenance looks after villas, apartments, offices and shops.
+              MABREY GENERAL MAINTENANCE LLC SPC looks after Villas, Apartments, Offices and Shops.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link className="btn-primary" to="/contact">Get a quotation<ArrowRight size={18} /></Link>
@@ -42,7 +42,7 @@ export default function Home() {
       <div className="container-x relative z-10 -mt-20">
         <div className="rounded-3xl bg-white p-5 shadow-2xl ring-1 shadow-ink/10 ring-navy/10">
           <h2 className="mb-4 text-lg">What do you need help with?</h2>
-          <ul className="grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-8">
+          <ul className="grid grid-cols-2 gap-2 sm:grid-cols-5">
             {services.map((s) => (
               <li key={s.id}>
                 <Link to={`/contact?service=${s.id}`} className="flex h-full flex-col items-center gap-2 rounded-2xl bg-mist px-2 py-4 text-center text-xs font-bold transition hover:bg-navy hover:text-white">
@@ -56,7 +56,7 @@ export default function Home() {
       </div>
 
       {/* Photo mosaic of services */}
-      <Section eyebrow="Services" title="Everything your property needs" intro="Repairs, installation and regular upkeep, arranged with one phone call.">
+      <Section eyebrow="Services" title="Everything your property needs" intro="Repairs, Installation and Upkeep, arranged with one phone call.">
         <div className="grid auto-rows-[15rem] gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((s, i) => (
             <Link key={s.id} to={`/services#${s.id}`} className={`reveal group relative isolate flex flex-col justify-end overflow-hidden rounded-3xl bg-ink p-5 text-white ${tileSize[i] ?? ''}`}>
@@ -74,7 +74,7 @@ export default function Home() {
       <section className="bg-mist py-16 sm:py-24">
         <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.3fr]">
           <div className="self-start lg:sticky lg:top-32">
-            <p className="kicker">Why Mabrey</p>
+            <p className="kicker">Why MABREY</p>
             <h2 className="text-3xl sm:text-4xl">No chasing different contractors</h2>
             <p className="mt-4 text-ink/65">Tell us the whole list once. We plan the trades and keep you informed.</p>
             <img src="/img/interior.jpg" alt="A clean, well kept room" loading="lazy" className="mt-8 aspect-16/10 w-full rounded-3xl object-cover" />

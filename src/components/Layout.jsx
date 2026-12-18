@@ -37,7 +37,7 @@ export default function Layout() {
               <img src="/logo.png" alt="MGM logo" className="h-13 w-auto" />
               <span className="leading-tight">
                 <span className="block text-lg font-extrabold text-navy">MABREY</span>
-                <span className="block text-xs text-ink/65">General Maintenance</span>
+                <span className="block text-[0.6rem] font-semibold tracking-wide text-ink/65">GENERAL MAINTENANCE LLC SPC</span>
               </span>
             </Link>
             <nav className="hidden items-center gap-1 md:flex">{navLinks}</nav>
